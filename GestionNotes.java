@@ -31,6 +31,25 @@ public class GestionNotes {
             System.out.println(note);
         }
 
+        double somme = 0;
+
+        for (double note : notes) {
+
+            somme += note;
+        }
+
+        if (!notes.isEmpty()) {
+
+            double moyenne = somme / notes.size();
+
+            System.out.println("Moyenne : " + moyenne);
+
+        } else {
+
+            System.out.println("Aucune note saisie.");
+}
+
+        
         scanner.close();
     }
 }
