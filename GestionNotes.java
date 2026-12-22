@@ -48,7 +48,27 @@ public class GestionNotes {
 
             System.out.println("Aucune note saisie.");
 }
+        if (!notes.isEmpty()) {
 
+            double maximum = notes.get(0);
+            double minimum = notes.get(0);
+
+        for (double note : notes) {
+
+            if (note > maximum) {
+            maximum = note;
+        }
+
+            if (note < minimum) {
+            minimum = note;
+        }
+    }
+
+            System.out.println("Meilleure note : " + maximum);
+            System.out.println("Moins bonne note : " + minimum);
+}
+
+        
         
         scanner.close();
     }
